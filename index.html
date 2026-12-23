@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061920">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="description" content="Check the EVAA.z contract on BNB Smart Chain and add it to a compatible wallet. No transaction or signature required.">
+  <title>EVAA.z · Add to wallet</title>
+  <link rel="icon" href="./bscscan.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="wordmark"><img src="./bscscan.png" alt="" width="32" height="32">EVAA<span>.z</span></div>
+    <a href="https://bscscan.com/token/0x7540A72e020D1b92173763C145A448019f2871aa" rel="noopener noreferrer" target="_blank">View on BscScan <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="title">
+      <div class="medal">
+        <div class="orbit" aria-hidden="true"></div>
+        <img src="./logo.png" width="256" height="256" alt="EVAA.z: a teal and gold Z over a jeweled ring" fetchpriority="high">
+        <span class="badge">BNB Smart Chain <b>Mainnet</b></span>
+      </div>
+      <div class="content">
+        <p class="label">BEP-20 token</p>
+        <h1 id="title">EVAA<span>.z</span></h1>
+        <p class="intro">On-chain name: <span>EVAA USD BRIDGED ZED07</span></p>
+        <dl>
+          <div><dt>Token symbol</dt><dd>EVAA.z</dd></div>
+          <div><dt>Decimals</dt><dd>18</dd></div>
+          <div><dt>Chain ID</dt><dd>56</dd></div>
+        </dl>
+        <div class="addr"><span class="field">Contract address</span><div class="addressLine"><code id="contract">0x7540A72e020D1b92173763C145A448019f2871aa</code><button type="button" id="copy" hidden>Copy</button></div></div>
+        <div id="choose" hidden><label for="wallet">Wallet</label><select id="wallet"></select></div>
+        <button type="button" id="add" hidden><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8V4H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V6"/><path d="M21 12h-5a2 2 0 0 0 0 4h5"/></svg><span>Add to wallet</span></button>
+        <noscript>Use the manual import instructions below.</noscript>
+        <p id="status" aria-live="polite" role="status">Import only. No payment, signature or spending approval.</p>
+        <details id="manual">
+          <summary>How to import manually</summary>
+          <ol><li>Select <strong>BNB Smart Chain</strong> (chain ID 56) in your wallet.</li><li>Choose <strong>Import token</strong> or <strong>Custom token</strong>. Paste the contract address shown above.</li><li>Check that the symbol is <strong>EVAA.z</strong> and decimals are <strong>18</strong>. Confirm only the token import.</li></ol>
+          <p>Each wallet decides which icons to show. It may use a generic icon even after import.</p>
+        </details>
+      </div>
+    </section>
+    <footer><p>The token name and logo do not verify a bridge, dollar backing or market value.</p><a href="./logo.png" download="EVAA.z.png">Download logo <span aria-hidden="true">↓</span></a></footer>
+  </main>
+</body>
+</html>
